@@ -1,0 +1,17 @@
+algoritmo "medianotas"
+
+var
+  nota1, nota2, media: real
+
+inicio
+  escreval("Informe a primeira nota: ")
+  leia(nota1)
+
+  escreval("Informe a segunda nota: ")
+  leia(nota2)
+
+  media <- (nota1 + nota2)/2
+
+  escreval("A média final é: "media)
+
+fimalgoritmo
