@@ -1,0 +1,12 @@
+algoritmo
+
+var
+  numero: inteiro
+
+inicio
+  numero <- 1
+  repita 
+    escreval(numero)
+    numero <- numero + 1
+  ate(numero > 3)
+fimalgoritmo
