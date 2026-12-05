@@ -1,0 +1,13 @@
+algoritmo "alunoseavaliacao"
+
+var
+  aluno, avaliacao: inteiro
+
+inicio
+  para aluno de 1 ate 3 faca
+    para avaliacao de 1 ate 3 faca
+      escreval(aluno, ", ", avaliacao)
+    fimpara
+  fimpara
+
+fimalgoritmo
